@@ -1,4 +1,5 @@
 #!/bin/bash
+
 read -p "Introduce el nombre del proyecto: " projectName
 mkdir -p "./$projectName"
 
