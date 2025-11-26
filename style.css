@@ -136,3 +136,45 @@ button:hover,
     color: #fff;
 }
 
+/* CONTENEDOR CENTRAL */
+.contenedor {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* TÍTULO CENTRADO */
+.titulo {
+    margin-top: 2%;
+    font-size: 6vh;
+    text-align: center;
+}
+
+/* SELECTS */
+.select-campo {
+    width: 100%;
+}
+
+/* CHECKBOX */
+.checkbox-fila {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* RESULTADOS */
+.resultado {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.gasolinera-card {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg-secondary);
+}
